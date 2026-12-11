@@ -160,6 +160,25 @@ body {
 }
 
 .item img {
+  padding-left: 2.5px;
+  padding-bottom: 1.5px;
   image-rendering: pixelated;
   width: 32px;
+}
+
+.item[data-name="My GitHub"] img{
+  width: 32px;
+  padding-left: 6px;
+  padding-bottom: 3px
+}
+.item[data-name="My Twitter"] img{
+  width: 48px;
+  padding-top: 12px;
+  padding-left: 3.5px;
+}
+
+.item[data-name="Close"] img{
+  width: 36px;
+  padding-top: 2px;
+  padding-right: 6px
 }
