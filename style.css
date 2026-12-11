@@ -21,7 +21,7 @@ body {
   padding-top: 2%;
   padding-left: 5%;
   box-sizing: border-box;
-  font: 18pt 'Minecraftia', sans-serif;
+  font: 1.75vw 'Minecraftia', sans-serif;
 }
 
 .mc-wrapper *,
@@ -34,7 +34,7 @@ body {
 
 /* Menu layout */
 .mc-menu {
-  --btn-size: 53pt;
+  --btn-size: 20%;
   display: grid;
   grid-template-columns: var(--btn-size) calc(var(--btn-size) * 10) var(--btn-size);
   grid-template-rows: repeat(3, var(--btn-size)) 16px var(--btn-size);
@@ -65,6 +65,13 @@ body {
 }
 .mc-menu .double .mc-button:nth-child(1) { grid-area: left; }
 .mc-menu .double .mc-button:nth-child(2) { grid-area: right; }
+
+.mc-title {
+  margin-top: -5%;
+  margin-bottom: 3%;
+  padding-left: 3%;
+  width: 70%;
+}
 
 /* Button */
 .mc-button {
@@ -120,8 +127,8 @@ body {
   image-rendering: pixelated;
   position: relative;
   display: none;
-  margin-top: 380px;
-  margin-left: 250px
+  padding-top: 476%;
+  padding: 350%;
 }
 
 .item {
