@@ -125,10 +125,10 @@ body {
   width: 364px;
   height: 44px;
   image-rendering: pixelated;
-  position: relative;
+  position: absolute;
   display: none;
-  padding-top: 476%;
-  padding: 350%;
+  margin-top: 23%;
+  margin-left: 20%;
 }
 
 .item {
